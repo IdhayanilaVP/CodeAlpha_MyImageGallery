@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="gallery-container">
+    <h1>❤️ My Image Gallery! ❤️</h1>
+    <div class="filter-buttons">
+      <button class="active" onclick="filterImages('all')">All</button>
+      <button onclick="filterImages('nature')">Nature</button>
+      <button onclick="filterImages('animals')">Animals</button>
+      <button onclick="filterImages('flowers')">Flowers</button>
+    </div>
+<div class="gallery">
+  <img src="nat2.jpg" class="nature" onclick="openLightbox(this)">
+  <img src="nat3.jpg" class="nature" onclick="openLightbox(this)">
+  <img src="nat4.jpg" class="nature" onclick="openLightbox(this)">
+  <img src="nat10.jpg" class="nature" onclick="openLightbox(this)">
+  <img src="nat1.jpg" class="nature" onclick="openLightbox(this)">
+  <img src="nat6.jpg" class="nature" onclick="openLightbox(this)">
+  <img src="nat7.jpg" class="nature" onclick="openLightbox(this)">
+  <img src="nat8.jpg" class="nature" onclick="openLightbox(this)">
+  <img src="nat5.jpg" class="nature" onclick="openLightbox(this)">
+  <img src="nat9.jpg" class="nature" onclick="openLightbox(this)">
+  <img src="ani1.jpg" class="animals" onclick="openLightbox(this)">
+  <img src="ani2.jpg" class="animals" onclick="openLightbox(this)">
+  <img src="ani3.jpg" class="animals" onclick="openLightbox(this)">
+  <img src="ani4.jpg" class="animals" onclick="openLightbox(this)">
+  <img src="ani5.jpg" class="animals" onclick="openLightbox(this)">
+  <img src="ani6.jpg" class="animals" onclick="openLightbox(this)">
+  <img src="ani7.jpg" class="animals" onclick="openLightbox(this)">
+  <img src="ani8.jpg" class="animals" onclick="openLightbox(this)">
+  <img src="ani9.jpg" class="animals" onclick="openLightbox(this)">
+  <img src="ani10.jpg" class="animals" onclick="openLightbox(this)">
+<img src="flo1.jpg" class="flowers" onclick="openLightbox(this)">
+<img src="flo2.jpg" class="flowers" onclick="openLightbox(this)">
+<img src="flo3.jpg" class="flowers" onclick="openLightbox(this)">
+<img src="flo4.jpg" class="flowers" onclick="openLightbox(this)">
+<img src="flo5.jpg" class="flowers" onclick="openLightbox(this)">
+<img src="flo6.jpg" class="flowers" onclick="openLightbox(this)">
+<img src="flo7.jpg" class="flowers" onclick="openLightbox(this)">
+<img src="flo8.jpg" class="flowers" onclick="openLightbox(this)">
+<img src="flo9.jpg" class="flowers" onclick="openLightbox(this)">
+<img src="flo10.jpg" class="flowers" onclick="openLightbox(this)">
+</div>
+</div>
+<div id="lightbox" class="lightbox">
+    <span class="close" onclick="closeLightbox()">&times;</span>
+    <img class="lightbox-content" id="lightbox-img">
+    <a class="prev" onclick="changeImage(-1)">❮</a>
+    <a class="next" onclick="changeImage(1)">❯</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
